@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="804" height="70" viewBox="0 0 804 70" font-family="Arial, Liberation Sans, sans-serif">
+<rect x="0" y="0" width="804" height="70" rx="27" fill="#262320"/>
+<g transform="translate(29 22) scale(1.0833)" color="#ff8f46" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><g fill="currentColor" stroke="none"><rect x="2" y="2" width="9" height="9" rx="3"/><circle cx="17.5" cy="6.5" r="4.5"/><rect x="13" y="13" width="9" height="9" rx="3"/><circle cx="6.5" cy="17.5" r="4.5"/></g></g>
+<text x="66" y="44" fill="#fff6e5" font-size="26" font-weight="700" text-anchor="start" letter-spacing="-0.8">Selected projects</text>
+<path d="M294 35q9 -10 18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0" fill="none" stroke="#ff8f46" opacity=".72" stroke-width="3" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,19 @@
+<div align="center">
+
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-small-dark.svg"><source media="(max-width: 600px)" srcset="assets/hero-small-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hey, I’m Misha. I build Windows apps and Telegram clients."></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="396" alt="Just a regular guy who loves cats and listening to music. Please don’t give me too much shit."></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="396" alt="Tech stack • Qt, .NET 8, WPF · Java, Android SDK · Direct3D 11, HLSL · Git, CMake, Gradle"></picture>
+
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/projects-small-dark.svg"><source media="(max-width: 600px)" srcset="assets/projects-small-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg"><img src="assets/projects-light.svg" width="100%" alt="Selected projects"></picture>
+
+<a href="https://t.me/opexgram"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/opexgram-dark.svg"><img src="assets/opexgram-light.svg" width="396" alt="Opexgram — Telegram for Android with a shitload of customization options and cool features."></picture></a> <a href="https://t.me/opexgram"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/opexgram-desktop-dark.svg"><img src="assets/opexgram-desktop-light.svg" width="396" alt="OpexGram Desktop — Telegram for Windows with a shitload of customization options and cool features."></picture></a>
+
+<a href="https://github.com/mihailkotovski/DynamicIsland"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dynamicisland-dark.svg"><img src="assets/dynamicisland-light.svg" width="396" alt="DynamicIsland — Music, timers and notifications in a little island at the top of your Windows desktop."></picture></a> <a href="https://github.com/mihailkotovski/WinterOverlay"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/winteroverlay-dark.svg"><img src="assets/winteroverlay-light.svg" width="396" alt="WinterOverlay — Falling snow, frost and strings of lights rendered on your desktop with Direct3D."></picture></a>
+
+<a href="https://github.com/mihailkotovski/smooth-cursor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/smooth-cursor-dark.svg"><img src="assets/smooth-cursor-light.svg" width="396" alt="smooth-cursor — A Lua script for OBS Studio that smooths cursor movement and zooms in on clicks."></picture></a> <a href="https://github.com/mihailkotovski/text-animation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/text-animation-dark.svg"><img src="assets/text-animation-light.svg" width="396" alt="text-animation — An exteraGram plugin that animates each keystroke and turns deleted letters into particles."></picture></a>
+
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity-small-dark.svg"><source media="(max-width: 600px)" srcset="assets/activity-small-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" width="100%" alt="GitHub activity, contribution streak and languages"></picture>
+
+<a href="https://github.com/mihailkotovski?tab=repositories"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/more-small-dark.svg"><source media="(max-width: 600px)" srcset="assets/more-small-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/more-dark.svg"><img src="assets/more-light.svg" width="100%" alt="All repositories"></picture></a>
+
+</div>
