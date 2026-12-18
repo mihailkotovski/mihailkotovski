@@ -139,18 +139,14 @@ class Cards:
 
     def hero(self, photo, compact=False):
         art = (DESIGN / "kitten.svg").read_text("utf-8").split(">", 1)[1].split("</svg>")[0]
-        for name, value in [("a", self.a), ("b", self.b), ("disc", self.disc)]:
-            art = art.replace(f"var(--{name})", value)
         w, h = (448, 218) if compact else (804, 224)
-        scale = .68 if compact else 1.08
-        x, y = (257, 25) if compact else (497, 3)
+        scale = .68 if compact else 1.04
+        x, y = (250, 32) if compact else (482, 7)
         left = 22 if compact else 35
         size = 32 if compact else 49
         parts = [
-            '<defs><radialGradient id="glow" cx=".82" cy=".55" r=".49">'
-            f'<stop stop-color="{self.a}" stop-opacity=".2"/><stop offset="1" stop-color="{self.a}" stop-opacity="0"/>'
-            f'</radialGradient><clipPath id="crop">{box(left, 23, 30, 30, 15, "white")}</clipPath></defs>',
-            box(0, 0, w, h, 32, self.base), box(0, 0, w, h, 32, "url(#glow)"),
+            f'<defs><clipPath id="crop">{box(left, 23, 30, 30, 15, "white")}</clipPath></defs>',
+            box(0, 0, w, h, 32, self.base),
             f'<image href="{photo}" x="{left}" y="23" height="30" width="30" clip-path="url(#crop)"/>',
             text(left+39, 44, "@"+USER, 16, self.b, 600),
             f'<text x="{left}" y="{93 if compact else 108}" font-size="{size}" font-weight="700" '
@@ -201,9 +197,7 @@ class Cards:
         scale = .91 if i < 2 else 1
         art = ICONS[slug].replace("var(--tile)", tile)
         parts = [
-            f'<defs><linearGradient id="shade" x2=".8" y2=".6"><stop stop-color="{accent}" stop-opacity=".1"/>'
-            f'<stop offset="1" stop-color="{accent}" stop-opacity="0"/></linearGradient></defs>',
-            box(0, 0, 396, 268, 22, self.face), box(0, 0, 396, 268, 22, "url(#shade)"),
+            box(0, 0, 396, 268, 28, self.face),
             box(27, 24, 58, 58, 19 if warm else 29, tile),
             f'<g color="#322216" transform="translate(56 53) scale({scale}) translate({-26 if i<2 else -28} {-26 if i<2 else -28})">{art}</g>',
             icon("arrow", 346, 28, 23, accent),
@@ -290,12 +284,14 @@ def picture(name, alt, width="100%", link=None, compact=False):
 
 
 def readme():
+    gap = "&emsp;"
+    half = 414
     rows = [picture("hero", "Hey, I’m Misha. I build Windows apps and Telegram clients.", compact=True),
-            picture("about", "Just a regular guy who loves cats and listening to music. Please don’t give me too much shit.", 396)
-            + " " + picture("stack", "Tech stack • " + " · ".join(", ".join(tags) for _, tags in STACK), 396),
+            picture("about", "Just a regular guy who loves cats and listening to music. Please don’t give me too much shit.", half)
+            + gap + picture("stack", "Tech stack • " + " · ".join(", ".join(tags) for _, tags in STACK), half),
             picture("projects", "Selected projects", compact=True)]
-    cards = [picture(p["icon"], p["name"] + " — " + p["description"], 396, p["url"]) for p in PROJECTS]
-    rows.extend(" ".join(cards[i:i+2]) for i in range(0, len(cards), 2))
+    cards = [picture(p["icon"], p["name"] + " — " + p["description"], half, p["url"]) for p in PROJECTS]
+    rows.extend(gap.join(cards[i:i+2]) for i in range(0, len(cards), 2))
     rows += [picture("activity", "GitHub activity, contribution streak and languages", compact=True),
              picture("more", "All repositories", link=HOME+"?tab=repositories", compact=True)]
     return '<div align="center">\n\n' + "\n\n".join(rows) + "\n\n</div>\n"
