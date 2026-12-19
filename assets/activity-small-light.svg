@@ -2,7 +2,7 @@
 <rect x="0" y="0" width="448" height="775" rx="32" fill="#fff6e8"/>
 <g transform="translate(28 27) scale(1.0833)" color="#b44006" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12h5l4-9 4.5 18 3.5-9h5"/></g><text x="65" y="49" fill="#382617" font-size="26" font-weight="700" text-anchor="start" letter-spacing="-0.9">GitHub activity</text>
 <rect x="28.0" y="74" width="193.0" height="98" rx="18" fill="#f5e1c4"/>
-<text x="124.5" y="123" fill="#b44006" font-size="38" font-weight="700" text-anchor="middle" letter-spacing="-1.3">87</text>
+<text x="124.5" y="123" fill="#b44006" font-size="38" font-weight="700" text-anchor="middle" letter-spacing="-1.3">90</text>
 <text x="124.5" y="152" fill="#674e39" font-size="16" font-weight="400" text-anchor="middle" letter-spacing="0">Stars earned</text>
 <rect x="227.0" y="74" width="193.0" height="98" rx="18" fill="#f5e1c4"/>
 <text x="323.5" y="123" fill="#7d501a" font-size="38" font-weight="700" text-anchor="middle" letter-spacing="-1.3">186</text>
