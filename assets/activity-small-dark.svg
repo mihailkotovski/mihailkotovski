@@ -95,10 +95,11 @@
 <rect x="391" y="359" width="28" height="15" rx="4" fill="#38312b"/>
 <rect x="391" y="379" width="28" height="15" rx="4" fill="#965d36"/>
 <rect x="391" y="399" width="28" height="15" rx="4" fill="#38312b"/>
+<rect x="391" y="419" width="28" height="15" rx="4" fill="#38312b"/>
 <g transform="translate(28 497) scale(0.9167)" color="#ff8f46" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M10 1c1 6-7 8-7 14a9 8 0 0 0 18 0c0-3-1-6-3-8 .2 2-1 4-2 4C16 7 14 3 10 1M9 18c0-2 2-3 3-5 1 2 3 3 3 5a3 3 0 0 1-6 0"/></g>
 <text x="58" y="516" fill="#fff6e5" font-size="21" font-weight="700" text-anchor="start" letter-spacing="0">Contribution streak</text>
 <text x="28" y="566" fill="#d8cbbf" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">Current</text>
-<text x="420" y="566" fill="#ffe4b2" font-size="20" font-weight="700" text-anchor="end" letter-spacing="0">1 day</text>
+<text x="420" y="566" fill="#ffe4b2" font-size="20" font-weight="700" text-anchor="end" letter-spacing="0">0 days</text>
 <text x="28" y="610" fill="#d8cbbf" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">Best this year</text>
 <text x="420" y="610" fill="#ff8f46" font-size="20" font-weight="700" text-anchor="end" letter-spacing="0">8 days</text>
 <text x="28" y="654" fill="#d8cbbf" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">Active days</text>
