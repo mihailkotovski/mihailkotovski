@@ -96,6 +96,7 @@
 <rect x="336" y="278" width="23" height="15" rx="4" fill="#ebbc91"/>
 <rect x="336" y="298" width="23" height="15" rx="4" fill="#f5e1c4"/>
 <rect x="336" y="318" width="23" height="15" rx="4" fill="#f5e1c4"/>
+<rect x="336" y="338" width="23" height="15" rx="4" fill="#f5e1c4"/>
 <g transform="translate(427 202) scale(0.9167)" color="#b44006" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M10 1c1 6-7 8-7 14a9 8 0 0 0 18 0c0-3-1-6-3-8 .2 2-1 4-2 4C16 7 14 3 10 1M9 18c0-2 2-3 3-5 1 2 3 3 3 5a3 3 0 0 1-6 0"/></g>
 <text x="457" y="221" fill="#382617" font-size="21" font-weight="700" text-anchor="start" letter-spacing="0">Contribution streak</text>
 <text x="427" y="271" fill="#674e39" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">Current</text>
